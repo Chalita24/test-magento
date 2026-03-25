@@ -1,0 +1,30 @@
+# Magento Base
+/app/etc/env.php
+/app/etc/config.php
+/var/*
+!/var/.htaccess
+/generated/*
+/pub/static/*
+!/pub/static/.htaccess
+
+# Composer Dependencies
+/vendor/
+
+# Media and Uploads
+/pub/media/*
+!/pub/media/.htaccess
+/pub/media/customer/*
+/pub/media/downloadable/*
+/pub/media/import/*
+
+# Logs & Temporary Files
+/*.log
+/var/log/*
+/var/report/*
+/var/tmp/*
+
+# IDE & System Files
+.idea/
+.vscode/
+.DS_Store
+thumbs.db
